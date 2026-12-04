@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#14181F" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Cronómetro Táctico - Kingshot Edition</title>
+  <style>
+    :root {
+      --bg-principal: #14181F;
+      --panel: #1F2631;
+      --borde: #3A4454;
+      --oro: #E5A93C;
+      --oro-hover: #F3BD56;
+      --texto-claro: #F4F1EA;
+      --texto-tenue: #8F9BB3;
+      --input-bg: #10141A;
+      --btn-sec: #28303D;
+      --btn-sec-hover: #353F4F;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-principal);
+      color: var(--texto-claro);
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px;
+    }
+
+    .app-container {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Encabezado */
+    header {
+      text-align: center;
+    }
+
+    header h1 {
+      color: var(--oro);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    header p {
+      color: var(--texto-tenue);
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+
+    /* Paneles */
+    .panel {
+      background-color: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 8px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .panel-resultado {
+      border: 1px solid var(--oro);
+      text-align: center;
+      padding: 16px 14px;
+    }
+
+    /* Filas de Inputs */
+    .input-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(58, 68, 84, 0.45);
+    }
+
+    .input-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .input-row:first-child {
+      padding-top: 0;
+    }
+
+    .input-row label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--texto-claro);
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      background-color: var(--input-bg);
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .stepper button {
+      background-color: var(--btn-sec);
+      color: var(--texto-claro);
+      border: none;
+      width: 38px;
+      height: 38px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+      user-select: none;
+    }
+
+    .stepper button:active {
+      background-color: var(--oro);
+      color: var(--bg-principal);
+    }
+
+    .stepper input {
+      width: 68px;
+      height: 38px;
+      background: transparent;
+      border: none;
+      color: var(--oro);
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+      -moz-appearance: textfield;
+    }
+
+    .stepper input::-webkit-outer-spin-button,
+    .stepper input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Botones principales */
+    .actions {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 12px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 6px;
+      padding: 13px 16px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+      transition: transform 0.1s ease, background-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--oro);
+      color: var(--bg-principal);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--oro-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--btn-sec);
+      color: var(--texto-claro);
+      border: 1px solid var(--borde);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--btn-sec-hover);
+    }
+
+    /* Zona de Resultados */
+    .consulta-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--texto-tenue);
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .resultado-valor {
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--oro);
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="app-container">
+    <header>
+      <h1>Calculadora KS by Osvu</h1>
+      <p>Cálculo de tiempo desde el momento actual</p>
+    </header>
+
+    <section class="panel">
+      <div class="input-row">
+        <label for="dias">DÍAS</label>
+        <div class="stepper">
+          <button type="button" onclick="ajustarValor('dias', -1)">−</button>
+          <input type="number" id="dias" value="0" min="0" max="9999" inputmode="numeric" />
+          <button type="button" onclick="ajustarValor('dias', 1)">+</button>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label for="horas">HORAS</label>
+        <div class="stepper">
+          <button type="button" onclick="ajustarValor('horas', -1)">−</button>
+          <input type="number" id="horas" value="0" min="0" max="999" inputmode="numeric" />
+          <button type="button" onclick="ajustarValor('horas', 1)">+</button>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label for="minutos">MINUTOS</label>
+        <div class="stepper">
+          <button type="button" onclick="ajustarValor('minutos', -1)">−</button>
+          <input type="number" id="minutos" value="0" min="0" max="999" inputmode="numeric" />
+          <button type="button" onclick="ajustarValor('minutos', 1)">+</button>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <label for="segundos">SEGUNDOS</label>
+        <div class="stepper">
+          <button type="button" onclick="ajustarValor('segundos', -1)">−</button>
+          <input type="number" id="segundos" value="0" min="0" max="999" inputmode="numeric" />
+          <button type="button" onclick="ajustarValor('segundos', 1)">+</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="btn btn-primary" onclick="calcularFechaFutura()">CALCULAR</button>
+      <button type="button" class="btn btn-secondary" onclick="limpiarCampos()">REINICIAR</button>
+    </div>
+
+    <section class="panel panel-resultado">
+      <div class="consulta-label" id="lblBase">CONSULTA: --/--/----  •  --:--:--</div>
+      <div class="resultado-valor" id="lblResultado">DD/MM/AAAA  |  HH:MM:SS</div>
+    </section>
+  </main>
+
+  <script>
+    function pad(numero) {
+      return String(numero).padStart(2, '0');
+    }
+
+    function formatearFechaHora(fecha, separador) {
+      const dia = pad(fecha.getDate());
+      const mes = pad(fecha.getMonth() + 1);
+      const anio = fecha.getFullYear();
+      const horas = pad(fecha.getHours());
+      const minutos = pad(fecha.getMinutes());
+      const segundos = pad(fecha.getSeconds());
+      return `${dia}/${mes}/${anio}${separador}${horas}:${minutos}:${segundos}`;
+    }
+
+    function ajustarValor(id, delta) {
+      const input = document.getElementById(id);
+      const actual = parseInt(input.value, 10) || 0;
+      const nuevo = Math.max(0, actual + delta);
+      input.value = nuevo;
+    }
+
+    function calcularFechaFutura() {
+      const dias = parseInt(document.getElementById('dias').value, 10) || 0;
+      const horas = parseInt(document.getElementById('horas').value, 10) || 0;
+      const minutos = parseInt(document.getElementById('minutos').value, 10) || 0;
+      const segundos = parseInt(document.getElementById('segundos').value, 10) || 0;
+
+      const ahora = new Date();
+      const msTotales = (
+        (dias * 86400) +
+        (horas * 3600) +
+        (minutos * 60) +
+        segundos
+      ) * 1000;
+
+      const fechaResultado = new Date(ahora.getTime() + msTotales);
+
+      document.getElementById('lblBase').textContent = `CONSULTA: ${formatearFechaHora(ahora, '  •  ')}`;
+      document.getElementById('lblResultado').textContent = formatearFechaHora(fechaResultado, '  |  ');
+    }
+
+    function limpiarCampos() {
+      ['dias', 'horas', 'minutos', 'segundos'].forEach(id => {
+        document.getElementById(id).value = '0';
+      });
+      document.getElementById('lblBase').textContent = 'CONSULTA: --/--/----  •  --:--:--';
+      document.getElementById('lblResultado').textContent = 'DD/MM/AAAA  |  HH:MM:SS';
+    }
+  </script>
+</body>
+</html>
