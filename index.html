@@ -115,3 +115,430 @@
       .games-grid {
         grid-template-columns: 1fr;
       }
+    }
+
+    .game-card {
+      background-color: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+
+    .game-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--oro);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .game-card.tarkov-card:hover {
+      border-color: var(--tarkov);
+    }
+
+    .game-img-wrap {
+      width: 100%;
+      height: 170px;
+      background: linear-gradient(135deg, #1b2433 0%, #0f141d 100%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .game-img-wrap.tarkov-bg {
+      background: linear-gradient(135deg, #272620 0%, #11110f 100%);
+    }
+
+    .game-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .game-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .badge-active {
+      background-color: var(--oro);
+      color: var(--bg-principal);
+    }
+
+    .badge-wip {
+      background-color: #2b2922;
+      color: var(--tarkov);
+      border: 1px solid var(--tarkov);
+    }
+
+    .game-info {
+      padding: 16px;
+    }
+
+    .game-info h2 {
+      font-size: 1.2rem;
+      color: var(--texto-claro);
+      margin-bottom: 4px;
+    }
+
+    .game-info p {
+      font-size: 0.85rem;
+      color: var(--texto-tenue);
+      line-height: 1.4;
+    }
+
+    /* Contenedor angosto para la calculadora */
+    .tool-wrapper {
+      width: 100%;
+      max-width: 420px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Paneles reutilizados de Kingshot */
+    .panel {
+      background-color: var(--panel);
+      border: 1px solid var(--borde);
+      border-radius: 8px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .panel-resultado {
+      border: 1px solid var(--oro);
+      text-align: center;
+      padding: 16px 14px;
+    }
+
+    .panel-tarkov {
+      background-color: var(--tarkov-bg);
+      border: 1px solid var(--tarkov);
+      text-align: center;
+      padding: 28px 22px;
+    }
+
+    .panel-tarkov h2 {
+      color: var(--tarkov);
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .panel-tarkov p {
+      color: var(--texto-tenue);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .wip-tag {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-family: "Consolas", monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--tarkov);
+      border: 1px dashed var(--tarkov);
+      background: rgba(154, 136, 102, 0.08);
+    }
+
+    /* Inputs Calculadora */
+    .input-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(58, 68, 84, 0.45);
+    }
+
+    .input-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .input-row:first-child { padding-top: 0; }
+
+    .input-row label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      background-color: var(--input-bg);
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .stepper button {
+      background-color: var(--btn-sec);
+      color: var(--texto-claro);
+      border: none;
+      width: 38px;
+      height: 38px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .stepper button:active {
+      background-color: var(--oro);
+      color: var(--bg-principal);
+    }
+
+    .stepper input {
+      width: 68px;
+      height: 38px;
+      background: transparent;
+      border: none;
+      color: var(--oro);
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+      -moz-appearance: textfield;
+    }
+
+    .stepper input::-webkit-outer-spin-button,
+    .stepper input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 12px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 6px;
+      padding: 13px 16px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+    }
+
+    .btn-primary { background-color: var(--oro); color: var(--bg-principal); }
+    .btn-primary:hover { background-color: var(--oro-hover); }
+
+    .btn-secondary {
+      background-color: var(--btn-sec);
+      color: var(--texto-claro);
+      border: 1px solid var(--borde);
+    }
+    .btn-secondary:hover { background-color: var(--btn-sec-hover); }
+
+    .consulta-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--texto-tenue);
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .resultado-valor {
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--oro);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="app-container">
+
+    <!-- ==================== VISTA 1: ÍNDICE ==================== -->
+    <section id="view-index" class="view active">
+      <header>
+        <h1>Centro de Herramientas</h1>
+        <p>Selecciona un juego para ver las utilidades disponibles</p>
+      </header>
+
+      <div class="games-grid">
+        <!-- Tarjeta Kingshot -->
+        <button type="button" class="game-card" onclick="cambiarVista('view-kingshot')">
+          <div class="game-img-wrap">
+            <img src="sources/images/kingshot.jpg" alt="Kingshot" onerror="this.style.display='none'" />
+            <span class="game-badge badge-active">1 Herramienta</span>
+          </div>
+          <div class="game-info">
+            <h2>Kingshot</h2>
+            <p>Cronómetro de campaña para calcular fecha y hora exacta de finalización.</p>
+          </div>
+        </button>
+
+        <!-- Tarjeta Escape from Tarkov -->
+        <button type="button" class="game-card tarkov-card" onclick="cambiarVista('view-tarkov')">
+          <div class="game-img-wrap tarkov-bg">
+            <img src="sources/images/tarkov.jpg" alt="Escape from Tarkov" onerror="this.style.display='none'" />
+            <span class="game-badge badge-wip">WIP</span>
+          </div>
+          <div class="game-info">
+            <h2>Escape from Tarkov</h2>
+            <p>Próximamente: panel con los códigos promocionales vigentes mediante scraping.</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 2: KINGSHOT ==================== -->
+    <section id="view-kingshot" class="view">
+      <div class="tool-wrapper">
+        <button type="button" class="btn-back" onclick="cambiarVista('view-index')">← Volver al índice</button>
+
+        <header>
+          <h1>Cronómetro de Campaña</h1>
+          <p>Kingshot • Cálculo de tiempo desde ahora</p>
+        </header>
+
+        <section class="panel">
+          <div class="input-row">
+            <label for="dias">DÍAS</label>
+            <div class="stepper">
+              <button type="button" onclick="ajustarValor('dias', -1)">−</button>
+              <input type="number" id="dias" value="0" min="0" max="9999" inputmode="numeric" />
+              <button type="button" onclick="ajustarValor('dias', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <label for="horas">HORAS</label>
+            <div class="stepper">
+              <button type="button" onclick="ajustarValor('horas', -1)">−</button>
+              <input type="number" id="horas" value="0" min="0" max="999" inputmode="numeric" />
+              <button type="button" onclick="ajustarValor('horas', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <label for="minutos">MINUTOS</label>
+            <div class="stepper">
+              <button type="button" onclick="ajustarValor('minutos', -1)">−</button>
+              <input type="number" id="minutos" value="0" min="0" max="999" inputmode="numeric" />
+              <button type="button" onclick="ajustarValor('minutos', 1)">+</button>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <label for="segundos">SEGUNDOS</label>
+            <div class="stepper">
+              <button type="button" onclick="ajustarValor('segundos', -1)">−</button>
+              <input type="number" id="segundos" value="0" min="0" max="999" inputmode="numeric" />
+              <button type="button" onclick="ajustarValor('segundos', 1)">+</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" onclick="calcularFechaFutura()">CALCULAR</button>
+          <button type="button" class="btn btn-secondary" onclick="limpiarCampos()">REINICIAR</button>
+        </div>
+
+        <section class="panel panel-resultado">
+          <div class="consulta-label" id="lblBase">CONSULTA: --/--/----  •  --:--:--</div>
+          <div class="resultado-valor" id="lblResultado">DD/MM/AAAA  |  HH:MM:SS</div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 3: TARKOV (WIP) ==================== -->
+    <section id="view-tarkov" class="view">
+      <div class="tool-wrapper">
+        <button type="button" class="btn-back" onclick="cambiarVista('view-index')">← Volver al índice</button>
+
+        <header>
+          <h1 style="color: var(--tarkov);">Escape from Tarkov</h1>
+          <p>Módulo de utilidades en desarrollo</p>
+        </header>
+
+        <section class="panel panel-tarkov">
+          <h2>CÓDIGOS PROMOCIONALES</h2>
+          <p>
+            Esta sección está en construcción. Aquí se mostrarán automáticamente los códigos activos obtenidos mediante web scraping.
+          </p>
+          <span class="wip-tag">[ STATUS: WORK IN PROGRESS ]</span>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Navegación entre vistas
+    function cambiarVista(idVista) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.getElementById(idVista).classList.add('active');
+    }
+
+    // Lógica de la Calculadora Kingshot
+    function pad(numero) {
+      return String(numero).padStart(2, '0');
+    }
+
+    function formatearFechaHora(fecha, separador) {
+      const dia = pad(fecha.getDate());
+      const mes = pad(fecha.getMonth() + 1);
+      const anio = fecha.getFullYear();
+      const horas = pad(fecha.getHours());
+      const minutos = pad(fecha.getMinutes());
+      const segundos = pad(fecha.getSeconds());
+      return `${dia}/${mes}/${anio}${separador}${horas}:${minutos}:${segundos}`;
+    }
+
+    function ajustarValor(id, delta) {
+      const input = document.getElementById(id);
+      const actual = parseInt(input.value, 10) || 0;
+      input.value = Math.max(0, actual + delta);
+    }
+
+    function calcularFechaFutura() {
+      const dias = parseInt(document.getElementById('dias').value, 10) || 0;
+      const horas = parseInt(document.getElementById('horas').value, 10) || 0;
+      const minutos = parseInt(document.getElementById('minutos').value, 10) || 0;
+      const segundos = parseInt(document.getElementById('segundos').value, 10) || 0;
+
+      const ahora = new Date();
+      const msTotales = (
+        (dias * 86400) +
+        (horas * 3600) +
+        (minutos * 60) +
+        segundos
+      ) * 1000;
+
+      const fechaResultado = new Date(ahora.getTime() + msTotales);
+
+      document.getElementById('lblBase').textContent = `CONSULTA: ${formatearFechaHora(ahora, '  •  ')}`;
+      document.getElementById('lblResultado').textContent = formatearFechaHora(fechaResultado, '  |  ');
+    }
+
+    function limpiarCampos() {
+      ['dias', 'horas', 'minutos', 'segundos'].forEach(id => {
+        document.getElementById(id).value = '0';
+      });
+      document.getElementById('lblBase').textContent = 'CONSULTA: --/--/----  •  --:--:--';
+      document.getElementById('lblResultado').textContent = 'DD/MM/AAAA  |  HH:MM:SS';
+    }
+  </script>
+</body>
+</html>
