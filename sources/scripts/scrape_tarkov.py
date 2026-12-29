@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 
-URL_INSIDER = "https://insider-gaming.com/escape-from-tarkov-codes/"
+URL_INSIDER = "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/"
 OUTPUT_PATH = "sources/data/codigos_tarkov.json"
 
 HEADERS = {
