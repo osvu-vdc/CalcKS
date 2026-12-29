@@ -1,8 +1,327 @@
 {
-  "ultima_actualizacion": "29/12/2026 04:42 UTC",
+  "ultima_actualizacion": "29/12/2026 04:48 UTC",
   "fecha_articulo": "December 27, 2026",
-  "total_activos": 0,
-  "total_antiguos": 0,
+  "total_activos": 3,
+  "total_antiguos": 50,
   "fuente_url": "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
-  "codigos": []
+  "codigos": [
+    {
+      "codigo": "INSIDERGAMING",
+      "estado": "activo",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "4GAMER",
+      "estado": "activo",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "GAMEMECA",
+      "estado": "activo",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "1YEAROFESCAPING",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "9GAG",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "UNDEADTARKOV",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "TARKOVHALLOWEEN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "EMBRACEPAIN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "PLAYYOURWAY",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SUDAKTUDAK",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "WIPE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "6NU9-UFK1-W2TX-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "6NU9-W2TX-UFK1-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "UFK1-6NU9-W2TX-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "UFK1-W2TX-6NU9-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "W2TX-6NU9-UFK1-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "W2TX-UFK1-6NU9-89RW-M96B",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "PCGAMESN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "3DMGAME",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "GAMESPARK",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "LVL80BOSS",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "LVL1SCAV",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "BOATTRIP",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "BACKTORAID",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "007ATHOME",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "POWER",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "POWERMOVE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "EAGLEEYE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "CARGOSHIP",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "HOLDMYMETA",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "KANISTRA",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "BITCOINS",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SPECIALDEAL",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SHKREKDIVISION",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "ELVISVISTA",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "WILDHUNT",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "WILWILBE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SCAVYBOI",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "ITSADRILL",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "MRPROPER",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "PAWNSHOP",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SOMESTUFF",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "BANHAMMER",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "GETWELLBEWELL",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "ONEMILLIONPLUS",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "WINTERISHERE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "USETHETAPE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SERVERMAN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "SMELLOFNAPALM",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "LETMEIN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "GIMMEWIRES",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "INTELPLEASE",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    },
+    {
+      "codigo": "PAY2WIN",
+      "estado": "posible_expirado",
+      "fuente": "Insider Gaming",
+      "detectado_el": "2026-12-29"
+    }
+  ]
 }
