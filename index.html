@@ -392,7 +392,7 @@
         <button type="button" class="game-card tarkov-card" onclick="cambiarVista('view-tarkov')">
           <div class="game-img-wrap tarkov-bg">
             <img src="sources/images/tarkov.jpg" alt="Escape from Tarkov" onerror="this.style.display='none'" />
-            <span class="game-badge badge-wip">WIP</span>
+            <span class="game-badge badge-active" style="background: var(--tarkov); color: #11110f;">Códigos Activos</span>
           </div>
           <div class="game-info">
             <h2>Escape from Tarkov</h2>
@@ -462,22 +462,40 @@
       </div>
     </section>
 
-    <!-- ==================== VISTA 3: TARKOV (WIP) ==================== -->
+    <!-- ==================== VISTA 3: TARKOV ==================== -->
     <section id="view-tarkov" class="view">
       <div class="tool-wrapper">
         <button type="button" class="btn-back" onclick="cambiarVista('view-index')">← Volver al índice</button>
 
         <header>
           <h1 style="color: var(--tarkov);">Escape from Tarkov</h1>
-          <p>Módulo de utilidades en desarrollo</p>
+          <p>Códigos promocionales • Insider Gaming</p>
         </header>
 
-        <section class="panel panel-tarkov">
-          <h2>CÓDIGOS PROMOCIONALES</h2>
-          <p>
-            Esta sección está en construcción. Aquí se mostrarán automáticamente los códigos activos obtenidos mediante web scraping.
-          </p>
-          <span class="wip-tag">[ STATUS: WORK IN PROGRESS ]</span>
+        <section class="panel panel-tarkov" style="padding: 18px 16px;">
+          <div id="tarkov-updated" style="font-size: 0.78rem; color: var(--texto-tenue); margin-bottom: 12px;">
+            Cargando códigos...
+          </div>
+
+          <input
+            type="text"
+            id="tarkov-search"
+            placeholder="Buscar código..."
+            oninput="filtrarCodigosTarkov()"
+            style="
+              width: 100%;
+              background: #10141A;
+              border: 1px solid var(--tarkov);
+              border-radius: 6px;
+              padding: 9px 12px;
+              color: var(--texto-claro);
+              font-size: 0.88rem;
+              margin-bottom: 14px;
+              outline: none;
+            "
+          />
+
+          <div id="tarkov-codes-list" style="display: flex; flex-direction: column; gap: 10px; text-align: left;"></div>
         </section>
       </div>
     </section>
@@ -539,6 +557,112 @@
       document.getElementById('lblBase').textContent = 'CONSULTA: --/--/----  •  --:--:--';
       document.getElementById('lblResultado').textContent = 'DD/MM/AAAA  |  HH:MM:SS';
     }
+
+    let todosLosCodigosTarkov = [];
+
+    function renderizarListaTarkov(lista) {
+      const contenedor = document.getElementById('tarkov-codes-list');
+      const activos = lista.filter(c => c.estado === 'activo');
+      const antiguos = lista.filter(c => c.estado !== 'activo');
+
+      const renderTarjeta = (item, esActivo) => `
+        <div style="
+          background: ${esActivo ? '#161b12' : '#11110f'};
+          border: 1px solid ${esActivo ? '#6f9e4d' : 'rgba(154,136,102,0.45)'};
+          border-radius: 6px;
+          padding: 10px 12px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 10px;
+          opacity: ${esActivo ? '1' : '0.82'};
+        ">
+          <div style="min-width: 0;">
+            <div style="
+              font-family: Consolas, monospace;
+              font-size: 0.98rem;
+              font-weight: 700;
+              color: ${esActivo ? '#9ad16d' : 'var(--tarkov)'};
+              word-break: break-all;
+            ">
+              ${item.codigo}
+            </div>
+            <div style="font-size: 0.72rem; color: var(--texto-tenue); margin-top: 2px;">
+              ${esActivo ? 'CONFIRMADO ACTIVO' : 'Antiguo / posible expirado'} • Detectado: ${item.detectado_el || 'N/A'}
+            </div>
+          </div>
+          <button type="button" onclick="copiarCodigo('${item.codigo}', this)" style="
+            background: ${esActivo ? '#25331c' : '#2b2922'};
+            color: ${esActivo ? '#9ad16d' : 'var(--tarkov)'};
+            border: 1px solid ${esActivo ? '#6f9e4d' : 'var(--tarkov)'};
+            border-radius: 5px;
+            padding: 6px 10px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            flex-shrink: 0;
+          ">COPIAR</button>
+        </div>
+      `;
+
+      let html = `<div style="font-size:0.78rem; font-weight:800; color:#9ad16d; margin:2px 0 4px;">ACTIVOS CONFIRMADOS (${activos.length})</div>`;
+      html += activos.length
+        ? activos.map(c => renderTarjeta(c, true)).join('')
+        : `<div class="wip-tag" style="text-align:center;">Sin códigos activos para esta búsqueda.</div>`;
+
+      if (antiguos.length) {
+        html += `
+          <details style="margin-top: 10px;" ${document.getElementById('tarkov-search').value.trim() ? 'open' : ''}>
+            <summary style="cursor:pointer; font-size:0.8rem; font-weight:700; color:var(--tarkov); padding:6px 0;">
+              Ver códigos antiguos / posiblemente expirados (${antiguos.length})
+            </summary>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+              ${antiguos.map(c => renderTarjeta(c, false)).join('')}
+            </div>
+          </details>
+        `;
+      }
+
+      contenedor.innerHTML = html;
+    }
+
+    function filtrarCodigosTarkov() {
+      const texto = document.getElementById('tarkov-search').value.trim().toUpperCase();
+      if (!texto) {
+        renderizarListaTarkov(todosLosCodigosTarkov);
+        return;
+      }
+      const filtrados = todosLosCodigosTarkov.filter(c => c.codigo.toUpperCase().includes(texto));
+      renderizarListaTarkov(filtrados);
+    }
+
+    async function cargarCodigosTarkov() {
+      const lblUpdated = document.getElementById('tarkov-updated');
+      const contenedor = document.getElementById('tarkov-codes-list');
+
+      try {
+        const res = await fetch(`sources/data/codigos_tarkov.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error('Archivo no encontrado');
+
+        const data = await res.json();
+        todosLosCodigosTarkov = data.codigos || [];
+        lblUpdated.textContent = `Revisión: ${data.ultima_actualizacion} • Artículo: ${data.fecha_articulo}`;
+        renderizarListaTarkov(todosLosCodigosTarkov);
+      } catch (err) {
+        lblUpdated.textContent = 'No se pudieron cargar los códigos.';
+        contenedor.innerHTML = `<div class="wip-tag" style="text-align:center;">Verifica que exista sources/data/codigos_tarkov.json</div>`;
+      }
+    }
+
+    function copiarCodigo(codigo, btn) {
+      navigator.clipboard.writeText(codigo).then(() => {
+        const original = btn.textContent;
+        btn.textContent = '¡COPIADO!';
+        setTimeout(() => btn.textContent = original, 1500);
+      });
+    }
+
+    cargarCodigosTarkov();
   </script>
 </body>
 </html>
