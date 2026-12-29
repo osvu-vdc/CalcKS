@@ -1,5 +1,288 @@
 {
-  "ultima_actualizacion": "29/12/2026 04:16 UTC",
-  "fuente": "https://www.pcgamesn.com/escape-from-tarkov/codes",
-  "codigos": []
+  "ultima_actualizacion": "29/12/2026 04:27 UTC",
+  "total": 50,
+  "fuentes": [
+    {
+      "nombre": "Escape from Tarkov Wiki",
+      "url": "https://escapefromtarkov.fandom.com/wiki/Promo_codes",
+      "status": "error: 403 Client Error: Forbidden for url: https://escapefromtarkov.fandom.com/wiki/Pr",
+      "encontrados": 0
+    },
+    {
+      "nombre": "PCGamesN",
+      "url": "https://www.pcgamesn.com/escape-from-tarkov/codes",
+      "status": "ok",
+      "encontrados": 0
+    },
+    {
+      "nombre": "Dexerto",
+      "url": "https://www.dexerto.com/escape-from-tarkov/escape-from-tarkov-codes-2427645/",
+      "status": "error: 404 Client Error: Not Found for url: https://www.dexerto.com/escape-from-tarkov/",
+      "encontrados": 0
+    },
+    {
+      "nombre": "Eurogamer",
+      "url": "https://www.eurogamer.net/escape-from-tarkov-codes",
+      "status": "error: 403 Client Error: Forbidden for url: https://www.eurogamer.net/escape-from-tarko",
+      "encontrados": 0
+    },
+    {
+      "nombre": "Insider Gaming",
+      "url": "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
+      "status": "ok",
+      "encontrados": 50
+    }
+  ],
+  "codigos": [
+    {
+      "codigo": "1YEAROFESCAPING",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "9GAG",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "UNDEADTARKOV",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "TARKOVHALLOWEEN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "EMBRACEPAIN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "PLAYYOURWAY",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SUDAKTUDAK",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "WIPE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "6NU9-UFK1-W2TX-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "6NU9-W2TX-UFK1-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "UFK1-6NU9-W2TX-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "UFK1-W2TX-6NU9-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "W2TX-6NU9-UFK1-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "W2TX-UFK1-6NU9-89RW-M96B",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "PCGAMESN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "3DMGAME",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "GAMESPARK",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "LVL80BOSS",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "LVL1SCAV",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "BOATTRIP",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "BACKTORAID",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "007ATHOME",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "POWER",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "POWERMOVE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "EAGLEEYE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "CARGOSHIP",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "HOLDMYMETA",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "KANISTRA",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "BITCOINS",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SPECIALDEAL",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SHKREKDIVISION",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "ELVISVISTA",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "WILDHUNT",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "WILWILBE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SCAVYBOI",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "ITSADRILL",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "MRPROPER",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "PAWNSHOP",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SOMESTUFF",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "BANHAMMER",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "GETWELLBEWELL",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "ONEMILLIONPLUS",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "WINTERISHERE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "USETHETAPE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SERVERMAN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "SMELLOFNAPALM",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "LETMEIN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "GIMMEWIRES",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "INTELPLEASE",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    },
+    {
+      "codigo": "PAY2WIN",
+      "recompensa": "Recompensa variada",
+      "fuente": "Insider Gaming"
+    }
+  ]
 }
